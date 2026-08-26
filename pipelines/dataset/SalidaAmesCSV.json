@@ -1,0 +1,24 @@
+{
+	"name": "SalidaAmesCSV",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AmesPropertyCSV",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": "salidaames.csv",
+				"folderPath": "salida1",
+				"container": "amespropertycsv"
+			},
+			"columnDelimiter": ";",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	}
+}

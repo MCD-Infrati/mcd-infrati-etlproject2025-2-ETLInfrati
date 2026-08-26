@@ -1,0 +1,23 @@
+{
+	"name": "input_sql",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "Almacenamiento_mongoDB",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": "inputsql.csv",
+				"container": "salida-bdrelacional"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	}
+}

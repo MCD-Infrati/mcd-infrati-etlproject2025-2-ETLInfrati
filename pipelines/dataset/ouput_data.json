@@ -1,0 +1,24 @@
+{
+	"name": "ouput_data",
+	"properties": {
+		"description": "Archivo de salida después de las transformaciones de la base de datos relacional.",
+		"linkedServiceName": {
+			"referenceName": "Almacenamiento_mongoDB",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": "outputrelacional.csv",
+				"container": "salida-bdrelacional"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	}
+}
